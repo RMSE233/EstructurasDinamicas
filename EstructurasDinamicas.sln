@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EstructurasDinamicas", "EstructurasDinamicas\EstructurasDinamicas.csproj", "{2BE96D5D-ED64-4597-B23A-D0355F513293}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Form1", "Form1\Form1.csproj", "{3F00FDE9-2DA7-4A35-82DA-AC89D46A4F5C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BE96D5D-ED64-4597-B23A-D0355F513293}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BE96D5D-ED64-4597-B23A-D0355F513293}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BE96D5D-ED64-4597-B23A-D0355F513293}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BE96D5D-ED64-4597-B23A-D0355F513293}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F00FDE9-2DA7-4A35-82DA-AC89D46A4F5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F00FDE9-2DA7-4A35-82DA-AC89D46A4F5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F00FDE9-2DA7-4A35-82DA-AC89D46A4F5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F00FDE9-2DA7-4A35-82DA-AC89D46A4F5C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2217EE30-C02F-43F7-8599-D7DBD572AC67}
+	EndGlobalSection
+EndGlobal
